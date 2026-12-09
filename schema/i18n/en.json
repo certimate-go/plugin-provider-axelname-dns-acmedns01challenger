@@ -1,0 +1,7 @@
+{
+  "plugin.axelname-dns.name": "Axelname",
+  "plugin.axelname-dns.description": "ACME DNS-01 via Axelname.",
+  "plugin.axelname-dns.access.nickname": "Account nickname",
+  "plugin.axelname-dns.access.token": "API token",
+  "plugin.axelname-dns.config.httpTimeout": "API request timeout in seconds"
+}

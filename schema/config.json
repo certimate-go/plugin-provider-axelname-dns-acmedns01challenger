@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "axelname-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.axelname-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "axelname-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "nickname",
+        "valueType": "text",
+        "labelKey": "plugin.axelname-dns.access.nickname",
+        "required": true
+      },
+      {
+        "name": "token",
+        "valueType": "secret",
+        "labelKey": "plugin.axelname-dns.access.token",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
